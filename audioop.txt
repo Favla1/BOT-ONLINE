@@ -1,0 +1,3 @@
+del "cogs\discord.py[voice]==2.3.py"
+del "cogs\discord.py==2.3.py"
+del "cogs\BOT_TOKEN=seu_token_aqui.txt"
